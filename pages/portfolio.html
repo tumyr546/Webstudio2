@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Портфоліо</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/2.0.0/modern-normalize.min.css"
+      integrity="sha512-4xo8blKMVCiXpTaLzQSLSw3KFOVPWhm/TRtuPVc4WG6kUgjH6J03IBuG7JZPkcWMxJ5huwaBpOpnwYElP/m6wg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,700;1,700&family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="stylesheet" href="../style/main.min.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <a href="../index.html" class="header__logo"
+          ><span class="header__color">Web</span>Studio</a
+        >
+        <button data-modal-header-open class="header__btn" type="button">
+          <svg class="header__menu">
+            <use href="../img/symbol-defs.svg#icon-menu"></use>
+          </svg>
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="../index.html" class="nav__link">Студія</a>
+            </li>
+            <li class="nav__item">
+              <a href="../pages/portfolio.html" class="nav__link curent"
+                >Портфоліо</a
+              >
+            </li>
+            <li class="nav__item">
+              <a href="#" class="nav__link">Контакти</a>
+            </li>
+          </ul>
+        </nav>
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="mailto:info@devstudio.com" class="header__link"
+              ><svg class="header__icon">
+                <use href="../img/symbol-defs.svg#icon-mail"></use></svg
+              ><span class="header__cell">info@devstudio.com</span></a
+            >
+          </li>
+          <li class="header__item">
+            <a href="tel:+380961111111" class="header__link"
+              ><svg class="header__icon">
+                <use href="../img/symbol-defs.svg#icon-smartphone"></use>
+              </svg>
+              <span class="header__cell">+38 096 111 11 11</span></a
+            >
+          </li>
+        </ul>
+        <div data-header-modal class="menu is-hidden">
+          <button data-modal-header-close class="menu__btn" type="button">
+            <svg class="menu__close">
+              <use href="../img/symbol-defs.svg#icon-close"></use>
+            </svg>
+          </button>
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a href="../index.html" class="menu__link">Студія</a>
+            </li>
+            <li class="menu__item">
+              <a href="../pages/portfolio.html" class="menu__link">Портфоліо</a>
+            </li>
+            <li class="menu__item">
+              <a href="#" class="menu__link">Контакти</a>
+            </li>
+          </ul>
+          <div class="menu__position">
+            <ul class="menu__list-contact">
+              <li class="menu__item-contact">
+                <a href="tel:+380961111111" class="menu__link-contact"
+                  >+38 096 111 11 11</a
+                >
+              </li>
+              <li class="menu__item-contact">
+                <a href="mailto:info@devstudio.com" class="menu__link-contact"
+                  >info@devstudio.com</a
+                >
+              </li>
+            </ul>
+            <ul class="menu__list-social">
+              <li class="menu__item-social">
+                <a href="" class="menu__link-social">Instagram</a>
+              </li>
+              <li class="menu__item-social">
+                <a href="" class="menu__link-social">Twitter</a>
+              </li>
+              <li class="menu__item-social">
+                <a href="" class="menu__link-social">Facebook</a>
+              </li>
+              <li class="menu__item-social">
+                <a href="" class="menu__link-social">LinkedIn</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="filter">
+        <div class="container">
+          <ul class="filter__list">
+            <li class="filter__item">
+              <button type="button" class="filter__button">Усі</button>
+            </li>
+            <li class="filter__item">
+              <button type="button" class="filter__button">Веб-сайти</button>
+            </li>
+            <li class="filter__item">
+              <button type="button" class="filter__button">Додатки</button>
+            </li>
+            <li class="filter__item">
+              <button type="button" class="filter__button">Дизайн</button>
+            </li>
+            <li class="filter__item">
+              <button type="button" class="filter__button">Маркетинг</button>
+            </li>
+          </ul>
+          <div class="goods">
+            <ul class="goods__list">
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img
+                    src="../img/laptop.jpg"
+                    alt="laptop"
+                    class="goods__img"
+                  />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Технокряк</h1>
+                  <p class="goods__info">Веб-сайт</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img
+                    src="../img/basketball.jpg"
+                    alt="basketball"
+                    class="goods__img"
+                  />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Постер New Orlean vs Golden Star</h1>
+                  <p class="goods__info">Дизайн</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img
+                    src="../img/seafood.jpg"
+                    alt="seafood"
+                    class="goods__img"
+                  />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Ресторан Seafood</h1>
+                  <p class="goods__info">Додаток</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img
+                    src="../img/headphones.jpg"
+                    alt="headphones"
+                    class="goods__img"
+                  />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Проєкт Prime</h1>
+                  <p class="goods__info">Маркетинг</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img src="../img/boxes.jpg" alt="boxes" class="goods__img" />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Проєкт Boxes</h1>
+                  <p class="goods__info">Додаток</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img
+                    src="../img/monitor.jpg"
+                    alt="monitor"
+                    class="goods-img"
+                  />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Inspiration has no Borders</h1>
+                  <p class="goods__info">Веб-сайт</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img src="../img/book.jpg" alt="book" class="goods__img" />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Видання Limited Edition</h1>
+                  <p class="goods__info">Дизайн</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img src="../img/tag.jpg" alt="tag" class="goods__img" />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Проєкт LAB</h1>
+                  <p class="goods__info">Маркетинг</p>
+                </div>
+              </li>
+              <li class="goods__item">
+                <div class="goods__box">
+                  <img
+                    src="../img/busness.jpg"
+                    alt="busness"
+                    class="goods__img"
+                  />
+                  <p class="goods__about">
+                    Ресурс пропонує комплексні пропозиції з різним рівнем
+                    функціоналу та сервісів. Все це дозволить відвідувачу
+                    отримати вичерпні відомості про компанію чи приватну особу.
+                  </p>
+                </div>
+                <div class="goods__wrap">
+                  <h1 class="goods__title">Growing Business</h1>
+                  <p class="goods__info">Додаток</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer__box">
+        <div class="info__box">
+          <a href="../index.html" class="info__logo"
+            ><span class="info__span">Web</span>Studio</a
+          >
+          <address class="address">
+            <a
+              href="https://www.google.com/maps/place/вулиця+Лесі+Українки,+26,+Київ,+02000/@50.5190835,30.4336481,17z/data=!3m1!4b1!4m10!1m2!2m1!1z0LwuINCa0LjRl9CyLCDQv9GALdGCINCb0LXRgdGWINCj0LrRgNCw0ZfQvdC60LgsIDI2!3m6!1s0x40d4d29b9e369069:0xff64663a5fd75cd5!8m2!3d50.5190802!4d30.4385136!15sCjPQvC4g0JrQuNGX0LIsINC_0YAt0YIg0JvQtdGB0ZYg0KPQutGA0LDRl9C90LrQuCwgMjaSARBnZW9jb2RlZF9hZGRyZXNz4AEA!16s%2Fg%2F11hz60_tnl?entry=ttu"
+              target="_blank"
+              class="address__info"
+              >м. Київ, пр-т Лесі Українки, 26</a
+            >
+            <ul class="address__list">
+              <li class="address__item">
+                <a href="mailto:info@devstudio.com" class="address__link"
+                  >info@devstudio.com</a
+                >
+              </li>
+              <li class="address__item">
+                <a href="tel:+380961111111" class="address__link"
+                  >+38 096 111 11 11</a
+                >
+              </li>
+            </ul>
+          </address>
+        </div>
+        <div class="social__box">
+          <h2 class="social__title">приєднуйтесь</h2>
+          <ul class="social__list">
+            <li class="social__item">
+              <a href="https://www.instagram.com" class="social__link">
+                <svg class="social__icon">
+                  <use href="../img/symbol-defs.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social__item">
+              <a href="https://x.com" class="social__link">
+                <svg class="social__icon">
+                  <use href="../img/symbol-defs.svg#icon-twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social__item">
+              <a
+                href="https://www.facebook.com/?locale=uk_UA"
+                class="social__link"
+              >
+                <svg class="social__icon">
+                  <use href="../img/symbol-defs.svg#icon-facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social__item">
+              <a href="https://ua.linkedin.com" class="social__link">
+                <svg class="social__icon">
+                  <use href="../img/symbol-defs.svg#icon-linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="form__box">
+          <h2 class="form__title">Підпишіться на розсилку</h2>
+          <form class="form__email">
+            <input
+              type="email"
+              placeholder="E-mail"
+              class="form__input"
+              required
+            />
+            <div class="from__container">
+              <button type="submit" class="form__btn">Підписатися</button>
+              <svg class="form__icon">
+                <use href="./img/symbol-defs.svg#icon-icon-send"></use>
+              </svg>
+            </div>
+          </form>
+        </div>
+      </div>
+    </footer>
+    <script src="../js/menu.js"></script>
+  </body>
+</html>
